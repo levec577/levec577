@@ -1,18 +1,18 @@
 ## Hi there 👋
 
-### Independent Founder & Solo Game Developer
+### Founder & Solo Game Developer
 
-Currently building **Tainted Coin** ([taintedcoin.com](https://taintedcoin.com)) — a bootstrapped, commercial 2D tactical dark-fantasy MMORPG targeting PC (Steam).
+Building **Tainted Coin** ([taintedcoin.com](https://taintedcoin.com)) — a bootstrapped, commercial 2D tactical dark-fantasy MMORPG for PC (Steam).
 
-#### Current Focus: Tainted Coin (Closed Pre-Alpha, Private Repository)
-- **Authoritative Server:** Custom C# / .NET 10 LTS 20 Hz UDP server (`LiteNetLib`) handling combat math, pathfinding, movement validation, crime/guard rules, and atomic P2P trading.
-- **Client & Shared Core:** MonoGame (`DesktopGL`) with a modular 4-project architecture (`Shared`, `Server`, `Client`, `Tests`).
-- **Quality & Testing:** Deterministic server-authoritative combat & persistence invariants backed by 190+ automated `xUnit` tests.
-- **Cloud & Target Infrastructure:** Leveraging AWS (Amazon Bedrock) in the R&D/testing pipeline; targeting dedicated Linux hosting, PostgreSQL, and Steamworks authentication ahead of closed Alpha playtests.
+#### Active Project: Tainted Coin (Closed Pre-Alpha, Private Repository)
+- **Authoritative Server:** Custom C# / .NET 10 LTS 20 Hz UDP server (`LiteNetLib`) handling deterministic d20 combat, pathfinding, movement validation, crime/guard rules, and atomic P2P trading.
+- **Client & Architecture:** MonoGame (`DesktopGL`) structured as a modular 4-project solution (`Shared`, `Server`, `Client`, `Tests`).
+- **Automated Testing:** Server-authoritative combat, security, and persistence invariants backed by 190+ `xUnit` tests.
+- **Cloud & Target Stack:** Utilizing AWS (Amazon Bedrock) in the R&D and automated testing workflow; targeting Linux dedicated hosting, PostgreSQL, and Steamworks authentication ahead of closed Alpha playtests.
 
 #### Background
-- Founder & Director of **AdCliniq** (UK Ltd, est. 2022) — digital operations, web architecture, and product development.
+Independent founder transitioning from web systems, automation, and digital operations into full-cycle commercial game development.
 
 #### Contact
 - Website: [taintedcoin.com](https://taintedcoin.com)
-- Direct Email: `founder@taintedcoin.com`
+- Email: `founder@taintedcoin.com`
