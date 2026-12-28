@@ -2,7 +2,7 @@
 
 ### Founder & Solo Game Developer
 
-I'm a solo developer building **Tainted Coin** a bootstrapped, commercial 2D tactical dark fantasy MMORPG for PC (Steam).
+I'm a solo developer building **Tainted Coin** a bootstrapped 2D dark fantasy MMORPG for PC (Steam) focused on a physical, player-driven economy and high-stakes tactical combat.
 
 #### Active Project: Tainted Coin (Closed Pre-Alpha, Private Repository)
 1/ **Authoritative Server:** Custom C# / .NET 10 LTS 20 Hz UDP server (`LiteNetLib`) handling deterministic d20 combat, pathfinding, movement validation, crime/guard rules, and atomic P2P trading.
